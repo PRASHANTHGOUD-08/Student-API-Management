@@ -108,3 +108,14 @@ Configure your MySQL credentials in `DBConnector.java` before running the projec
 ---
 
 **Built as a backend learning project using Java Servlets and JDBC.**
+
+## Screenshots
+
+### Project Structure
+![Project Structure](screenshots/project-structure.png)
+
+### Create Student – POST
+![POST Student](screenshots/post-student.png)
+
+### Retrieve Students – GET
+![GET Students](screenshots/get-students.png)
